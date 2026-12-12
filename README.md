@@ -7,10 +7,12 @@ A standalone, elegant Thank You landing page designed for **alexnadia.com**.
 ## 🌟 Features
 
 - **Title & Greeting**: "Alex & Nadia's Wedding — Thank You For Celebrating With Us"
-- **Wedding Photo**: High-resolution photo of Alex & Nadia.
+- **Wedding Photo**: High-resolution portrait of Alex & Nadia.
 - **Heartfelt Message**: Thanking guests for coming and sharing the best day of your lives.
-- **Shared Photo Gallery**: Prominent button linking to the shared Google Photos album (`https://photos.app.goo.gl/VNzDrgGhqyPizhzX8`) where guests can view and upload their own photos/videos.
-- **Consistent Aesthetics**: Exact same typography (*Cinzel Decorative* & *Noto Serif Display*), foil SVG header graphic, colors, and subtle micro-animations.
+- **Professional Photos**: Dedicated gallery link (`https://photos.app.goo.gl/uJaR33VW7fgtXA7G8`) for guests to browse and download the professional wedding photographs.
+- **Guest Photos**: Shared uploadable Google Photos album (`https://photos.app.goo.gl/VNzDrgGhqyPizhzX8`) where guests can view and upload their own photos and videos.
+- **Wedding Video**: Embedded click-to-play wedding film with direct YouTube link (`https://www.youtube.com/watch?v=XWl-wfwJXdY`).
+- **Consistent Aesthetics**: Self-hosted typography (*Cinzel Decorative* & *Noto Serif Display*), champagne-gold rings crest, responsive mobile/tablet/desktop layout, and the classic footer Easter egg.
 
 ---
 
